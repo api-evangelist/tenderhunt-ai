@@ -1,4 +1,4 @@
-# TenderHunt AI
+# TenderHunt
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TenderHunt AI provides an AI‑powered platform that helps businesses and individuals find and analyze public procurement tenders in Belarus. By aggregating data from multiple government procurement portals, the service offers real‑time notifications, AI‑driven document analysis, price and risk estimation, and competitor insights. Users can search by keywords, upload tender documents for automatic parsing, and receive recommendations on whether to participate. The platform supports multiple regions, offers tiered subscription plans, and integrates with Telegram for alerts.
+TenderHunt provides AI-powered search and aggregation of Belarusian public procurement tenders. It consolidates data from multiple government procurement portals, offers keyword and niche search, price corridor alerts, document analysis, and chat-based assistance to help users decide whether to participate in tenders.
 
-**Areas:** Company · AI · Procurement · Belarus · Government
+**Areas:** AI · Procurement · Belarus · TenderSearch · Chatbot
 
-## TenderHunt AI on APIs.io
+## TenderHunt on APIs.io
 
-Everything profiled for TenderHunt AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tenderhunt-ai/](https://apis.io/providers/tenderhunt-ai/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [TenderHunt AI API](https://apis.io/apis/tenderhunt-ai/tenderhunt-ai-api/) — AI‑powered procurement tender search and analysis API
+Everything profiled for TenderHunt is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tenderhunt-ai/](https://apis.io/providers/tenderhunt-ai/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -84,7 +80,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [TenderHunt AI Domain Security](https://apis.io/security/tenderhunt-ai/tenderhunt-ai-domain-security/)
+- [TenderHunt Domain Security](https://apis.io/security/tenderhunt-ai/tenderhunt-ai-domain-security/)
 
 ## Where to find this API
 
@@ -96,18 +92,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 9.7** — minimal · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 7.4** — minimal · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 64.3 |
+| Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
 | Access clarity | 17.0 |
 
-**Agent readiness 24.2** — agent-aware
+**Agent readiness 21.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -122,7 +118,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | yes |
+| Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -133,11 +129,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 12.7** — Government & Public Sector
+**Regulatory alignment 12.7** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tenderhunt-ai/](https://apis.io/providers/tenderhunt-ai/).
 
@@ -145,7 +138,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TenderHunt AI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TenderHunt: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
